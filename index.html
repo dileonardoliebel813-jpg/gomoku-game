@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋游戏</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>五子棋游戏</h1>
+        <div class="game-info">
+            <div class="player-info">
+                <span class="current-player">当前玩家: <span id="currentPlayer">黑子</span></span>
+            </div>
+            <div class="game-status">
+                <span id="gameStatus">游戏进行中...</span>
+            </div>
+        </div>
+        <canvas id="gameBoard" width="450" height="450"></canvas>
+        <div class="controls">
+            <button id="resetButton" class="btn">重新开始</button>
+            <button id="undoButton" class="btn">悔棋</button>
+        </div>
+    </div>
+    <script type="module" src="game.js"></script>
+</body>
+</html>
